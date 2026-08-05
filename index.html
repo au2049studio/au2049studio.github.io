@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<!--
+  Page d'accueil publique du studio — sert d'adresse « Site Web » sur la fiche Play Store.
+  Volontairement sobre et factuelle : aucune promesse, aucun lien mort.
+  Quand LIFEISH sera publié, remplacer le bloc « bientôt » par le lien Play Store.
+-->
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Au2049 Studio</title>
+<meta name="description" content="Au2049 Studio — studio de jeux indépendant. LIFEISH, un simulateur de vie où votre lignée continue après vous.">
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    max-width: 720px; margin: 0 auto; padding: 20px 18px 64px;
+    line-height: 1.6; color: #23201c; background: #fbf7ef;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e8e2d6; background: #17140f; }
+    a { color: #ffcf6b; }
+    .card { background: #2a2114; color: #f2e8d4; border-color: #4a3d28; }
+    .langbar button { background: #211c14; color: #e8e2d6; border-color: #4a3d28; }
+    .langbar button[aria-pressed="true"] { background: #ffcf6b; color: #17140f; }
+    .legal a { background: #211c14; border-color: #4a3d28; }
+  }
+  h1 { font-size: 1.9rem; margin: 0 0 2px; }
+  h2 { font-size: 1.15rem; margin: 30px 0 8px; }
+  .sub { color: #8a7a5a; font-size: .95rem; margin: 0 0 22px; }
+  a { color: #a86b1e; }
+  .card {
+    background: #fff6e6; color: #3a2b22; border: 1px solid #e6d3a8; border-radius: 12px;
+    padding: 18px 20px; margin: 18px 0;
+  }
+  .tag { font-size: .78rem; color: #8a7a5a; letter-spacing: .04em; text-transform: uppercase; }
+  .baseline { font-size: 1.25rem; font-weight: 700; margin: 6px 0 10px; }
+  .legal { display: flex; gap: 10px; flex-wrap: wrap; margin: 10px 0 0; }
+  .legal a {
+    display: inline-block; text-decoration: none; font-weight: 600; font-size: .92rem;
+    background: #fff; border: 1px solid #e6d3a8; border-radius: 999px; padding: 8px 16px;
+  }
+  footer { margin-top: 40px; font-size: .85rem; color: #8a7a5a; }
+  .langbar { display: flex; gap: 8px; margin: 0 0 18px; flex-wrap: wrap; }
+  .langbar button {
+    font: inherit; font-weight: 700; cursor: pointer;
+    background: #fff; color: #3a2b22; border: 1px solid #e6d3a8; border-radius: 999px;
+    padding: 6px 16px;
+  }
+  .langbar button[aria-pressed="true"] { background: #a86b1e; color: #fff; border-color: #a86b1e; }
+  section[data-lang] { display: none; }
+  section[data-lang].active { display: block; }
+</style>
+</head>
+<body>
+
+<div class="langbar" role="group" aria-label="Language">
+  <button type="button" onclick="setL('fr')" data-b="fr">🇫🇷 Français</button>
+  <button type="button" onclick="setL('en')" data-b="en">🇬🇧 English</button>
+  <button type="button" onclick="setL('es')" data-b="es">🇪🇸 Español</button>
+</div>
+
+<!-- ============================ FRANÇAIS ============================ -->
+<section data-lang="fr">
+<h1>Au2049 Studio</h1>
+<p class="sub">Studio de jeux indépendant.</p>
+
+<div class="card">
+  <div class="tag">Notre jeu</div>
+  <div class="baseline">LIFEISH — Ta vie s'arrête. Ta famille continue.</div>
+  <p>Un simulateur de vie : nais quelque part, fais des choix chaque année, bâtis une carrière, une fortune, une famille — puis regarde ta lignée reprendre le flambeau.</p>
+  <p>Le jeu complet est gratuit, fonctionne <strong>hors ligne</strong>, ne demande <strong>aucun compte</strong> et n'a <strong>pas d'abonnement</strong>. En français, en anglais et en espagnol.</p>
+  <p class="sub" style="margin:12px 0 0">Bientôt sur Google Play.</p>
+</div>
+
+<h2>Informations légales</h2>
+<div class="legal">
+  <a href="politique-confidentialite.html">Politique de confidentialité</a>
+  <a href="conditions-utilisation.html">Conditions d'utilisation</a>
+  <a href="suppression-donnees.html">Supprimer mes données</a>
+</div>
+
+<h2>Nous écrire</h2>
+<p><a href="mailto:au2049studio@gmail.com">au2049studio@gmail.com</a> — nous lisons chaque message.</p>
+
+<footer>© 2026 Au2049 Studio</footer>
+</section>
+
+<!-- ============================ ENGLISH ============================ -->
+<section data-lang="en">
+<h1>Au2049 Studio</h1>
+<p class="sub">Independent game studio.</p>
+
+<div class="card">
+  <div class="tag">Our game</div>
+  <div class="baseline">LIFEISH — Your life ends. Your family goes on.</div>
+  <p>A life simulator: be born somewhere, make choices year by year, build a career, a fortune, a family — then watch your bloodline carry the torch.</p>
+  <p>The full game is free, works <strong>offline</strong>, requires <strong>no account</strong> and has <strong>no subscription</strong>. In English, French and Spanish.</p>
+  <p class="sub" style="margin:12px 0 0">Coming soon to Google Play.</p>
+</div>
+
+<h2>Legal</h2>
+<div class="legal">
+  <a href="politique-confidentialite.html">Privacy policy</a>
+  <a href="conditions-utilisation.html">Terms of use</a>
+  <a href="suppression-donnees.html">Delete my data</a>
+</div>
+
+<h2>Contact</h2>
+<p><a href="mailto:au2049studio@gmail.com">au2049studio@gmail.com</a> — we read every message.</p>
+
+<footer>© 2026 Au2049 Studio</footer>
+</section>
+
+<!-- ============================ ESPAÑOL ============================ -->
+<section data-lang="es">
+<h1>Au2049 Studio</h1>
+<p class="sub">Estudio de videojuegos independiente.</p>
+
+<div class="card">
+  <div class="tag">Nuestro juego</div>
+  <div class="baseline">LIFEISH — Tu vida acaba. Tu familia sigue.</div>
+  <p>Un simulador de vida: nace en algún lugar, decide año tras año, construye una carrera, una fortuna, una familia — y mira cómo tu linaje toma el relevo.</p>
+  <p>El juego completo es gratuito, funciona <strong>sin conexión</strong>, no pide <strong>ninguna cuenta</strong> y no tiene <strong>suscripción</strong>. En español, inglés y francés.</p>
+  <p class="sub" style="margin:12px 0 0">Próximamente en Google Play.</p>
+</div>
+
+<h2>Información legal</h2>
+<div class="legal">
+  <a href="politique-confidentialite.html">Política de privacidad</a>
+  <a href="conditions-utilisation.html">Condiciones de uso</a>
+  <a href="suppression-donnees.html">Borrar mis datos</a>
+</div>
+
+<h2>Contacto</h2>
+<p><a href="mailto:au2049studio@gmail.com">au2049studio@gmail.com</a> — leemos todos los mensajes.</p>
+
+<footer>© 2026 Au2049 Studio</footer>
+</section>
+
+<script>
+  function setL(l){
+    var secs = document.querySelectorAll('section[data-lang]');
+    for (var i=0;i<secs.length;i++){ secs[i].classList.toggle('active', secs[i].getAttribute('data-lang')===l); }
+    var btns = document.querySelectorAll('.langbar button');
+    for (var j=0;j<btns.length;j++){ btns[j].setAttribute('aria-pressed', btns[j].getAttribute('data-b')===l ? 'true':'false'); }
+    document.documentElement.lang = l;
+    try { localStorage.setItem('pp_lang', l); } catch(e){}
+  }
+  (function(){
+    var l = null;
+    try { l = localStorage.getItem('pp_lang'); } catch(e){}
+    if (!l) { var n = (navigator.language||'fr').slice(0,2).toLowerCase(); l = (n==='en'||n==='es') ? n : 'fr'; }
+    setL(l);
+  })();
+</script>
+</body>
+</html>
